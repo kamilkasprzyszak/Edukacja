@@ -1,45 +1,47 @@
-# Programy i Narzędzia do Szybkiej Nauki (Accelerated Learning)
+# Pakiet Narzędzi Rachunkowości i Onboardingowych (SKwP / UoR / Handel)
 
-Repozytorium zawiera autorskie skrypty i aplikacje, które automatyzują i przyspieszają proces nauki. Narzędzia zostały zaprojektowane tak, aby były **całkowicie uniwersalne** – nie są przypisane do żadnej konkretnej branży. Pomagają w szybszym przejściu od surowych materiałów (tekstów, dokumentów) do realnego opanowania teorii i praktyki w dowolnej dziedzinie.
+Repozytorium zawiera praktyczne, lekkie aplikacje webowe (`HTML5`, `CSS3`, `Vanilla JavaScript ES6`) zaprojektowane do **przyspieszania dekretacji księgowej**, nawigacji po przepisach **Ustawy o Rachunkowości (UoR)** oraz **skracania czasu wdrożenia (onboardingu) nowych pracowników** w działach handlowo-logistycznych.
 
-Wszystkie programy opierają się na sprawdzonych metodach edukacyjnych: aktywnej powtórce (Active Recall), systemie powtórek interwałowych (Spaced Repetition) oraz automatycznym przetwarzaniu danych.
-
-<img width="1651" height="922" alt="image" src="https://github.com/user-attachments/assets/a9628b45-9126-4397-9868-3a425bc65220" />
+Wszystkie narzędzia działają natychmiast w przeglądarce (offline, zero zewnętrznych zależności) i łączą wiedzę merytoryczną z kursu **Stowarzyszenia Księgowych w Polsce (SKwP)** z interaktywnym wyszukiwaniem i metodą *Active Recall*.
 
 ---
 
-## 🛠️ Struktura Projektu
+## Zawartość repozytorium (1:1 z kodem źródłowym)
 
-Katalog jest podzielony według funkcji, jakie pełnią poszczególne programy:
+### 1. [`Księgowość/Wyszukiwarka Kont Księgowych`](./Księgowość/Wyszukiwarka%20Kont%20Księgowych)
+* **Plik główny:** `Wyszukiwarka.html`
+* **Problem biznesowy:** Początkujący księgowi i pracownicy działów finansowych tracą czas na wertowanie zakładowego planu kont przy nietypowych opisach na fakturach kosztowych.
+* **Rozwiązanie:** Wyszukiwarka czasu rzeczywistego (*Live Search*) obejmująca zespoły kont `0–8` wg standardu szkoleniowego **SKwP**. Mapuje potoczne określenia z dokumentów (np. *„paliwo”*, *„czynsz”*, *„prąd”*, *„mandat”*) bezpośrednio na właściwy numer konta oraz jego charakter księgowy (**Aktywne Wn**, **Pasywne Ma**, **Kosztowe**, **Przychodowe**, **Aktywno-Pasywne**).
 
-### 1. Automatyczne tworzenie materiałów i fiszek (`/generators`)
-Skrypty, które zamieniają surowy tekst lub tabele w gotowe materiały do nauki.
-* **Parsery materiałów:** Narzędzia, które automatycznie wyciągają najważniejsze definicje i reguły z długich dokumentów, e-booków czy aktów prawnych.
-* **Generatory baz do Anki/Markdown:** Skrypty przenoszące ustrukturyzowane dane (np. słowniki, tabele) bezpośrednio do aplikacji do nauki fiszek (Anki) lub czystych notatek tekstowych.
-
-### 2. Symulatory i testy wiedzy (`/simulators`)
-Interaktywne narzędzia uruchamiane w konsoli, które służą do sprawdzania wiedzy w praktyce.
-* **Inteligentne testy:** Algorytmy, które dopasowują trudność pytań do użytkownika – częściej wyświetlają zagadnienia, w których popełniasz błędy, optymalizując czas nauki.
-* **Symulatory procedur:** Programy weryfikujące, czy poprawnie i w dobrej kolejności wykonujesz określone operacje (np. sekwencje działań w procesach technologicznych czy rozliczeniach).
-
-### 3. Narzędzia do wyciągania najważniejszych informacji (`/parsers`)
-Skrypty automatyzujące wybór kluczowego materiału według zasady Pareto (80/20).
-* **Ekstraktory tekstu (NLP):** Proste programy analizujące tekst w celu wyizolowania najistotniejszych pojęć i słów kluczowych, co pozwala odrzucić szum informacyjny.
+<img width="900" alt="Wyszukiwarka Kont Księgowych SKwP" src="https://github.com/user-attachments/assets/d822a3a8-2d4d-456d-8a86-20e7b75093fe" />
 
 ---
 
-## 🌐 Przykłady Zastosowania w Praktyce
+### 2. [`Księgowość/UoR Bilans`](./Księgowość/UoR%20Bilans)
+* **Plik główny:** `bilans.html`
+* **Problem biznesowy:** Ręczne przeszukiwanie tekstu Ustawy o Rachunkowości w PDF w celu sprawdzenia układu pozycji sprawozdawczych dla różnych typów podmiotów.
+* **Rozwiązanie:** Interaktywne, wielopoziomowe drzewo bilansu obsługujące **wszystkie 5 załączników do UoR** (Załącznik 1 – Jednostki Inne, Załącznik 2 – Banki, Załącznik 3 – Zakłady Ubezpieczeń, Załącznik 4 – Jednostki Mikro, Załącznik 5 – Jednostki Małe) z filtrowaniem na żywo i automatycznym rozwijaniem ścieżki nadrzędnej.
 
-Elastyczność kodu została z powodzeniem przetestowana na skrajnie zróżnicowanych obszarach wiedzy:
-
-* **Księgowość i Finanse:** Szybka strukturyzacja i nauka planów kont, przepisów podatkowych oraz standardów rachunkowości.
-* **Handel Ilościowy i Kodowanie:** Przyspieszone zapamiętywanie składni języków programowania (MQL5, Python), formuł matematycznych oraz dokumentacji API giełd.
-* **Farmacja i Chemia:** Efektywna nauka nomenklatury chemicznej, interakcji substancji czynnych oraz restrykcyjnych procedur laboratoryjnych.
+<img width="900" alt="Wyszukiwarka Pozycji Bilansowych UoR" src="https://github.com/user-attachments/assets/c6d9c07a-31ee-47a8-82c4-3c62d3563333" />
 
 ---
 
-## 💻 Stack Technologiczny
+### 3. [`Księgowość/Trener Księgowy`](./Księgowość/Trener%20Księgowy)
+* **Plik główny:** `ksiegowy.html`
+* **Rozwiązanie:** Proceduralny generator zadań bilansowych i symulator klasyfikacji Aktywów oraz Pasywów dla 4 sektorów gospodarki (Produkcja, Handel i E-commerce, IT/Usługi, Rolnictwo) wraz z wbudowanym case study (`MED-POL S.A.`), walidacją błędów w czasie rzeczywistym oraz kalkulatorem brakującego kapitału podstawowego (`Aktywa = Pasywa`).
 
-* **Języki programowania:** Python, Bash
-* **Formaty danych:** JSON, CSV, Markdown
-* **Metody edukacyjne:** Spaced Repetition (system powtórek), Active Recall (aktywne testowanie)
+---
+
+### 4. [`Handel/Branża Meblarska`](./Handel/Branża%20Meblarska)
+* **Pliki źródłowe:** `Meblomaster.html`, `script.js`, `style.css`
+* **Problem biznesowy:** Długi czas wdrażania nowych sprzedawców i logistyków, którzy muszą posługiwać się na pamięć dziesiątkami 4-cyfrowych indeksów systemowych dostawców oraz terminami realizacji zamówień.
+* **Rozwiązanie:** Narzędzie onboardingowe łączące fiszki skojarzeniowe, dynamiczny moduł quizu w 3 kierunkach (*Indeks → Dostawca*, *Dostawca → Indeks*, *Dostawca → Czas dostawy*) oraz moduł treningu pamięciowego.
+
+<img width="900" alt="MebloMaster Onboarding" src="https://github.com/user-attachments/assets/e9df9d57-7c51-4bbb-ad71-35682f1928f6" />
+
+---
+
+## Stack technologiczny
+* **Frontend:** HTML5, CSS3 (zmienne CSS, responsywny układ wielokolumnowy, Dark Mode)
+* **Logika:** Vanilla JavaScript (ES6+) — filtrowanie struktur drzewiastych JSON, walidacja reguł bilansowych, zero zewnętrznych bibliotek
+* **Domena:** Rachunkowość finansowa (SKwP, Ustawa o Rachunkowości), procesy handlowo-logistyczne
